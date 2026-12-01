@@ -1,10 +1,11 @@
-import { Activity, BookOpen, Dumbbell, Home, NotebookPen } from 'lucide-react';
+import { Activity, BookOpen, Dumbbell, Home, Microscope, NotebookPen } from 'lucide-react';
 
-export type Page = 'home' | 'math' | 'stats' | 'toolkit' | 'library';
+export type Page = 'home' | 'math' | 'svt' | 'stats' | 'toolkit' | 'library';
 
 const items: { id: Page; label: string; icon: typeof Home }[] = [
   { id: 'home', label: 'Locker Room', icon: Home },
   { id: 'math', label: 'Math Training', icon: Dumbbell },
+  { id: 'svt', label: 'SVT Training', icon: Microscope },
   { id: 'stats', label: 'My Stats', icon: Activity },
   { id: 'toolkit', label: 'Game Day Toolkit', icon: NotebookPen },
   { id: 'library', label: 'Academy', icon: BookOpen },
